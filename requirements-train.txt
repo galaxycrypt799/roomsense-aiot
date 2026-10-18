@@ -1,0 +1,3 @@
+-r requirements.txt
+ultralytics>=8.2,<9
+onnx>=1.15,<2
