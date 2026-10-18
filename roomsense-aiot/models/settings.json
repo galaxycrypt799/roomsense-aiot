@@ -1,0 +1,26 @@
+{
+  "baseline_frozen": {
+    "stage": "baseline_frozen",
+    "size": 640,
+    "threshold": 0.15,
+    "n": 400,
+    "mae": 5.74,
+    "rmse": 8.234986338786483,
+    "sha256": "35056408f0656fbe93ace9bb6b7d4c4057e47681e3859b4f3bbcda3b66c665cd",
+    "source_sha256": "6dca522beb2a09a813196a9922888ed4827175e2ccaf30e315acae742cbf1eca",
+    "nms_iou": 0.7,
+    "max_boxes": 300
+  },
+  "finetuned": {
+    "stage": "finetuned",
+    "size": 640,
+    "threshold": 0.15,
+    "n": 400,
+    "mae": 4.3925,
+    "rmse": 6.711370947876447,
+    "sha256": "ff79117c9baa520f7c9de05cb0780d942724c052986e2fbe693b631c1e212334",
+    "source_sha256": "dfc23ea102bd4b3cda55e6ffb47885cb12c649e5dc6c3edb6e0f9273847d7810",
+    "nms_iou": 0.7,
+    "max_boxes": 300
+  }
+}
