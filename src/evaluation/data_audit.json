@@ -1,0 +1,30 @@
+{
+  "class_name": "person",
+  "images_by_split": {
+    "test_a": 500,
+    "test_b": 493,
+    "train": 2528,
+    "val": 854
+  },
+  "objects_by_split": {
+    "test_a": 17217,
+    "test_b": 9280,
+    "train": 61638,
+    "val": 22538
+  },
+  "degenerate_boxes_skipped_by_split": {
+    "test_a": 1,
+    "test_b": 0,
+    "train": 4,
+    "val": 1
+  },
+  "xml_dimension_mismatches_by_split": {
+    "test_a": 0,
+    "test_b": 9,
+    "train": 36,
+    "val": 15
+  },
+  "duplicate_contents_within_split": {},
+  "source_images": 4375,
+  "unique_image_contents": 4375
+}

@@ -1,0 +1,44 @@
+# Môi trường và cấu hình máy
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env*
+**/secrets.toml
+*.key
+*.pem
+*.log
+*.zip
+
+# Ảnh, bảng đối chiếu và tài liệu nội bộ
+anh test/
+evaluation/school/
+slides/
+RoomSense.html
+output/
+tmp/
+data/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.avi
+*.mkv
+*.mov
+!assets/talk.jpg
+!assets/hall.jpg
+
+# Các lần thử nghiệm và trọng số ngoài
+runs/
+weights/
+*.pt
+*.onnx
+!roomsense-aiot/models/baseline_frozen.onnx
+!roomsense-aiot/models/finetuned.onnx
